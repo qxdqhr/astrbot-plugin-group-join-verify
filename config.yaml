@@ -1,0 +1,26 @@
+# Excel 路径（相对本插件目录或绝对路径）
+excel_path: "codes.xlsx"
+# 首行是否为表头。为 true 时根据 qq_header / code_header 在首行查找列；为 false 时用 qq_col_index / code_col_index（从 0 开始）
+header_row: true
+# 表头中与 QQ 列、核销码列对应的文字（不区分大小写；支持包含关系，如配置 qq 可匹配表头 QQ号）
+qq_header: "qq"
+code_header: "核销码"
+# header_row 为 false 时使用：第 1 列 QQ 为 0，第 2 列核销码为 1
+qq_col_index: 0
+code_col_index: 1
+# 若填写群号则仅在这些群内生效；留空表示所有群
+allowed_group_ids: []
+# 拒绝时通过 OneBot 返回给申请人的原因（部分客户端可能不展示）
+reject_reason: "QQ 与核销码与登记信息不一致，请核对后重新申请。"
+# 核销码是否区分大小写（QQ 列按数字/文本原样比对，不做大小写变换）
+case_sensitive: false
+# 是否忽略用户附言首尾空白
+strip_answer: true
+# 合法数据缓存秒数（修改 Excel 后会按文件修改时间失效）
+cache_ttl_seconds: 30
+# 附言解析：auto=整段 + 每行 + 分词 + 「答案：/核销码：」等标签后的内容（适合入群问答模板附言）
+comment_parse: auto
+# 拒绝时是否输出附言原文、raw 摘要（含 comment/message）；关闭后仍会打一行「拒绝诊断」摘要
+log_reject_detail: true
+# 每次从 Excel 重新载入缓存时打一行（路径、行数、mtime）
+log_excel_reload: true

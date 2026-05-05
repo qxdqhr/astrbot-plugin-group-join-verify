@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+*.egg-info/
+
+# LibreOffice / Excel 锁文件
+.~lock.*
+
+# 登记表可能含真实 QQ/核销码，默认不纳入版本库；需要示例可单独维护 codes.example.xlsx
+codes.xlsx

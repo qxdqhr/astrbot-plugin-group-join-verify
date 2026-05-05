@@ -1,0 +1,7 @@
+name: group_join_verify
+display_name: 加群 Excel 校验
+author: local
+desc: OneBot 下根据 Excel 中「QQ 与核销码同一行」与申请人 user_id、附言匹配后自动同意或拒绝入群。
+version: "1.2.2"
+support_platforms:
+  - aiocqhttp
